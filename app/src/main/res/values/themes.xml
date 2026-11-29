@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Dark window background so there is no white flash before Compose draws. -->
+    <style name="Theme.SonicResQ" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">#0A0F1C</item>
+        <item name="android:statusBarColor">#0A0F1C</item>
+        <item name="android:navigationBarColor">#0A0F1C</item>
+    </style>
+</resources>
