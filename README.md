@@ -100,4 +100,4 @@ If the sender shows no acknowledgement, check **both** phones. The receiver may 
 
 ## 👨‍💻 Project Contact
 
-**Roshanlal Maddheshiya** · MCA student at KIET Deemed to be University, Ghaziabad · [GitHub @EC-Roshan](https://github.com/EC-Roshan)
+**Roshanlal Maddheshiya, Arpita Thakur, Abhishek Kumar Yadav, Divesh Kumar Yadav** · MCA student at KIET Deemed to be University, Ghaziabad · [GitHub @EC-Roshan](https://github.com/EC-Roshan)
